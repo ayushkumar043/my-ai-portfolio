@@ -11,7 +11,7 @@ explain photosynthesis
 ```
 ROLE: You are a Biology teacher.
 TASK: Explain photosynthesis .
-CONTEXT:
+CONTEXT: The student is struggling in biology.
 INSTRUCTIONS / CONSTRAINTS: Explain in 5 bullet points , under 100 words , with one real - life example .
 AUDIENCE: Class 8 student
 ```
